@@ -14,7 +14,7 @@ Esta imagen corresponde con la configuración de la partida, donde te pregunta c
 
 ![]( https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/Configuracion_del_juego.png )
 
-Aquí se muestra el tablero del juego siendo cada casilla las 4 categorías del juego (C-Ciencia, T-Televisión y Cine, G-Geografía y D-Deportes, así como '-'-Pierde turno y '+'- Tirar de nuevo).
+Aquí se muestra el tablero del juego siendo cada casilla las 4 categorías del juego (C-Ciencia, T-Televisión y Cine, G-Geografía y D-Deportes, Q- Quesito, así como '-'-Pierde turno y '+'- Tirar de nuevo).
 
 ![]( https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/Tablero.png )
 
