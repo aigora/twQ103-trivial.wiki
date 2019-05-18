@@ -11,13 +11,14 @@ Obtener el quesito correspondiente a cada categoría, sumando un total de 4 ques
 
 ### Funcionamiento. 
 ***
-1.  Diagrama de flujo general. 
+_**1.  Diagrama de flujo general.**_ 
 
 En primer lugar se muestra el diagrama de flujo que representa el funcionamiento general del programa realizado.
+
 ![]( https://github.com/aigora/twQ103-trivial/blob/master/DF1.0.png )
 
 Como se puede comprobar en el diagrama anterior, tenemos una serie de acciones posibles a realizar siguiendo un menú con opciones. A continuación se explica como el  programa ejecuta el juego y las acciones asociadas a dicha ejecución. 
-*  
+
 Esta imagen se corresponde con las reglas del juego disponibles para cada jugador que pueden consultar antes de iniciar una partida nueva.
 
 ![]( https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/Reglas_del_juego1.0.png) 
