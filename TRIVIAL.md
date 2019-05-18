@@ -1,4 +1,5 @@
-Welcome to the twQ103-trivial wiki!
+### BIENVENIDO A LA PAGINA OFICIAL DE TRIVIAL!
+#### Aqui te explicaremos como funciona nuestra aplicacion y que debeis hacer para utilizarla. 
  
 En primer lugar se muestra el diagrama de flujo elaborado para entender el funcionamiento del programa realizado, en nuestro caso, el juego del TRIVIAL.
 ![]( https://github.com/aigora/twQ103-trivial/blob/master/DF1.0.png )
