@@ -28,7 +28,8 @@ El menú presenta 3 opciones:
 
 La funcion "menu" imprime estas opciones y permite escoger cual de ellas se desea ejecutar, a continuación se muestra la impresion por pantalla del menú de la aplicación y el diagrama de flujo que explica la ejecución de esta función.
 
-  
+![](https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/LOGO_TRIVIAL.png)
+
 
 
 
@@ -58,4 +59,3 @@ En esta imagen se ve cómo se van mostrando las preguntas a responder por cada j
 ![]( https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/Ronda_Preguntas.png )
 
  
-
