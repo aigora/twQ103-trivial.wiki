@@ -1,8 +1,9 @@
 # BIENVENIDO A LA PÁGINA OFICIAL DE TRIVIAL!
 ***
-## Aqui te explicaremos como funciona nuestra aplicación y que debeis hacer para utilizarla.
 ![](https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/LOGO_TRIVIAL.png)
- 
+## Aqui te explicaremos como funciona nuestra aplicación y que debeis hacer para utilizarla.
+***
+
 ### Descripción de la aplicación. 
 ***
  TRIVIAL es un juego de preguntas y respuestas, en el cual los jugadores atraviesan un tablero de opciones dinámicas, consta de 4 categorías de preguntas: televisión y cine, deportes, ciencias y geografía. Para obtener la victoria el jugador debe acumular el quesito correspondiente a cada categoría.   
