@@ -1,4 +1,4 @@
-**_# BIENVENIDO A LA PÁGINA OFICIAL DE TRIVIAL!_**
+# **_BIENVENIDO A LA PÁGINA OFICIAL DE TRIVIAL!_**
 
 ![](https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/LOGO_TRIVIAL.png)
 ## Aqui te explicaremos como funciona nuestra aplicación y que debeis hacer para utilizarla.
