@@ -8,7 +8,7 @@
 Obtener el quesito correspondiente a cada categoría, sumando un total de 4 quesitos.   
 
 ### Funcionamiento. 
-- 1. Diagrama de flujo. 
+*Diagrama de flujo. 
 En primer lugar se muestra el diagrama de flujo elaborado para entender el funcionamiento del programa realizado, en nuestro caso, el juego del TRIVIAL.
 ![]( https://github.com/aigora/twQ103-trivial/blob/master/DF1.0.png )
 
