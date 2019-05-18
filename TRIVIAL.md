@@ -21,7 +21,7 @@ En primer lugar se muestra el diagrama de flujo que representa el funcionamiento
 
 Como se puede comprobar en el diagrama anterior, tenemos una serie de acciones posibles a realizar siguiendo un menú con opciones. A continuación se explican los codigos asociados al menú y a la ejecucion del juego. 
 
-### _**2. Menú.**_
+_**2. Menú.**_
 
 El menú presenta 3 opciones: 
 * Reglas del juego: Imprime las reglas y condiciones para iniciar la partida. 
@@ -32,8 +32,9 @@ La funcion "menu" imprime estas opciones y permite escoger cual de ellas se dese
 
 ![](https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/menu.png)
 
+    *Reglas del juego: esta imagen se corresponde con las reglas del juego disponibles para cada jugador que pueden consultar antes de iniciar una partida nueva.
 
-
+![]( https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/Reglas_del_juego1.0.png) 
 
 
 
@@ -42,9 +43,7 @@ La funcion "menu" imprime estas opciones y permite escoger cual de ellas se dese
 
 A continuación se explica como el  programa ejecuta el juego y las acciones asociadas a dicha ejecución. 
 
-Esta imagen se corresponde con las reglas del juego disponibles para cada jugador que pueden consultar antes de iniciar una partida nueva.
 
-![]( https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/Reglas_del_juego1.0.png) 
 
 
 Esta imagen corresponde con la configuración de la partida, donde te pregunta cuántos jugadores serán, que nombres tienen la elección de ficha para el juego y quién empezará en primer lugar.
