@@ -2,7 +2,6 @@
 
 ![](https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/LOGO_TRIVIAL.png)
 ## Aqui te explicaremos como funciona nuestra aplicación y que debeis hacer para utilizarla.
-***
 
 ### Descripción de la aplicación. 
 ***
