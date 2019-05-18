@@ -17,7 +17,23 @@ En primer lugar se muestra el diagrama de flujo que representa el funcionamiento
 
 ![]( https://github.com/aigora/twQ103-trivial/blob/master/DF1.0.png )
 
-Como se puede comprobar en el diagrama anterior, tenemos una serie de acciones posibles a realizar siguiendo un menú con opciones. A continuación se explica como el  programa ejecuta el juego y las acciones asociadas a dicha ejecución. 
+Como se puede comprobar en el diagrama anterior, tenemos una serie de acciones posibles a realizar siguiendo un menú con opciones. A continuación se explica el codigo del menú. 
+
+### _**2. Menú.**_
+
+El menú presenta 3 opciones: 
+* Reglas del juego: Imprime las reglas y condiciones para iniciar la partida. 
+* Inciar partida: Opción asociada a la ejecución del jeugo. 
+* Salir del juego: Se cierra la aplicación con un saludo: "Hasta pronto". 
+
+
+
+
+
+
+
+
+A continuación se explica como el  programa ejecuta el juego y las acciones asociadas a dicha ejecución. 
 
 Esta imagen se corresponde con las reglas del juego disponibles para cada jugador que pueden consultar antes de iniciar una partida nueva.
 
