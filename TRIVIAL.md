@@ -17,7 +17,7 @@ _**1.  Diagrama de flujo general.**_
 
 En primer lugar se muestra el diagrama de flujo que representa el funcionamiento general del programa realizado.
 
-https://github.com/aigora/twQ103-trivial/blob/master/Diagrama_de_Flujo_TRIVIAL.png
+![](https://github.com/aigora/twQ103-trivial/blob/master/Diagrama_de_Flujo_TRIVIAL.png)
 
 Como se puede comprobar en el diagrama anterior, tenemos una serie de acciones posibles a realizar siguiendo un menú con opciones. A continuación se explican los códigos asociados al menú y a la ejecución del juego. 
 
