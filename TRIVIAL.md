@@ -25,7 +25,7 @@ _**2. Menú.**_
 
 El menú presenta 3 opciones: 
 * Reglas del juego: Imprime las reglas y condiciones para iniciar la partida. 
-* Inciar partida: Opción asociada a la ejecución del jeugo. 
+* Iniciar partida: Opción asociada a la ejecución del juego. 
 * Salir del juego: Se cierra la aplicación con un saludo: "Hasta pronto". 
 
 La funcion "menu" imprime estas opciones y permite escoger cual de ellas se desea ejecutar, a continuación se muestra la impresion por pantalla del menú de la aplicación y el diagrama de flujo que explica la ejecución de esta función.
