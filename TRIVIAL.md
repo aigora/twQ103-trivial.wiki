@@ -51,7 +51,7 @@ A continuación se explica cómo el  programa ejecuta el juego y las acciones as
 
 Aquí se muestra el tablero del juego, cada casilla tiene asignada una función: generar una pregunta de la categoria correspondiente a su letra (C-Ciencia, T-Televisión y Cine, G-Geografía y D-Deportes), cuando es una "Q" da la oportunidad de ganar un quesito cuya categoría será eleccion del jugador , si contiene un '-' hace que el jugador pierda el turno y si es un '+' hace que el jugador tire de nuevo los dados.
 
-![]( https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/Tablero.png )
+![](https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/tablero_con_leyenda.png)
 
 * Preguntas:
 
