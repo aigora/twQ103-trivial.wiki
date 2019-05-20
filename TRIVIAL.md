@@ -49,13 +49,13 @@ A continuación se explica cómo el  programa ejecuta el juego y las acciones as
 
 * Tablero:
 
-Aquí se muestra el tablero del juego, cada casilla tiene asignada una función: generar una pregunta de la categoria correspondiente a su letra (C-Ciencia, T-Televisión y Cine, G-Geografía y D-Deportes), cuando es una "Q" da la oportunidad de ganar un quesito cuya categoría será eleccion del jugador , si contiene un '-' hace que el jugador pierda el turno y si es un '+' hace que el jugador tire de nuevo los dados.
+A continuación se muestra el tablero del juego, cada casilla tiene asignada una función: generar una pregunta de la categoria correspondiente a su letra (C-Ciencia, T-Televisión y Cine, G-Geografía y D-Deportes), cuando es una "Q" da la oportunidad de ganar un quesito cuya categoría será eleccion del jugador , si contiene un '-' hace que el jugador pierda el turno y si es un '+' hace que el jugador tire de nuevo los dados.
 
 ![](https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/tablero_con_leyenda.png)
 
 * Preguntas:
 
-Las preguntas, opciones de respuesta, respuesta correcta, categoria y el numero de pregunta se almacenan en un fichero llamado "preguntas.txt", un ejemplo del formato que se utiliza para almacenarlas es el siguiente: 
+Las preguntas, opciones de respuesta, el número de pregunta, respuesta correcta y categoría se almacenan en un fichero llamado "preguntas.txt", se guardan siguiendo el formato _"Pregunta? OpcionA OpcionB Numero_de_pregunta Respuesta_Correcta_Categoria"_, un ejemplo de dicho formato es el siguiente:
 
 **Quien_es_coronado_King_In_The_North_en_la_temporada_6_de_Games_Of_Thrones? A._Rob_Stark B._Rikon_Stark C._Jhon_Snow 1 C Tele** 
 
