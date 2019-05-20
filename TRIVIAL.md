@@ -34,7 +34,7 @@ La función "menu" imprime estas opciones y permite escoger cual de ellas se des
 
 La siguiente imagen se corresponde con las reglas del juego disponibles para cada jugador que pueden consultar antes de iniciar una partida nueva.
 
-![]( https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/Reglas_del_juego1.0.png) 
+![]( https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/reglas_trivial.png) 
 
 
 _**3. Configuración de partida.**_ 
