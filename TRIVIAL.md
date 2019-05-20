@@ -17,7 +17,7 @@ _**1.  Diagrama de flujo general.**_
 
 En primer lugar se muestra el diagrama de flujo que representa el funcionamiento general del programa realizado.
 
-![](https://github.com/aigora/twQ103-trivial/blob/master/Diagrama_de_Flujo_TRIVIAL.png)
+https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/Diagrama_de_Flujo_TRIVIAL.png
 
 Como se puede comprobar en el diagrama anterior, tenemos una serie de acciones posibles a realizar siguiendo un menú con opciones. A continuación se explican los códigos asociados al menú y a la ejecución del juego. 
 
@@ -46,7 +46,7 @@ Esta imagen corresponde con la configuración de la partida, donde te pregunta c
 *Asignación de turnos: 
 En primer luga el programa ejecuta la función "turno" para hacer que cada jugador tire el dado y selecciona cual es el jugador que ha tirado el dado de mayor puntuación. Luego, dentro del main hay un bucle for que reordena a los jugadores tomando como referencia el jugador con mayor puntuación en los dados, creando una nueva estructura llamada "jugadores_orden". La manera en que se ordenan los jugadores es señalada en el siguiente ejemplo:
 
-  ![](https://github.com/aigora/twQ103-trivial/blob/master/Asignacion_Turnos.png)
+![](https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/Asignacion_Turnos.png)
 
 _**3. Ejecución de la partida.**_
 
