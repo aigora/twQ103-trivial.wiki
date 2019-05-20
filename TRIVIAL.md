@@ -32,30 +32,37 @@ La funcion "menu" imprime estas opciones y permite escoger cual de ellas se dese
 
 ![](https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/menu.png)
 
-    *Reglas del juego: esta imagen se corresponde con las reglas del juego disponibles para cada jugador que pueden consultar antes de iniciar una partida nueva.
+La siguiente imagen se corresponde con las reglas del juego disponibles para cada jugador que pueden consultar antes de iniciar una partida nueva.
 
 ![]( https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/Reglas_del_juego1.0.png) 
 
-
-
-
-
+_**3. Ejecución de la partida.**_
 
 A continuación se explica como el  programa ejecuta el juego y las acciones asociadas a dicha ejecución. 
 
-
-
+* Configuración de partida: 
 
 Esta imagen corresponde con la configuración de la partida, donde te pregunta cuántos jugadores serán, que nombres tienen la elección de ficha para el juego y quién empezará en primer lugar.
 
 ![]( https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/Configuracion_del_juego.png )
 
+* Tablero:
+
 Aquí se muestra el tablero del juego siendo cada casilla las 4 categorías del juego (C-Ciencia, T-Televisión y Cine, G-Geografía y D-Deportes, Q- Quesito, así como '-'-Pierde turno y '+'- Tirar de nuevo).
 
 ![]( https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/Tablero.png )
 
+* Preguntas:
 
-En esta imagen se ve cómo se van mostrando las preguntas a responder por cada jugador. Si es correcta, se muestra un mensaje y se vuelve a repetir el turno de dicho jugador, si no, pasa el turno al siguiente jugador.  
+Las preguntas, opciones de respuesta, respuesta correcta, categoria y el numero de pregunta se almacenan en un fichero llamado "preguntas.txt", un ejemplo del formato que se utiliza para almacenarlas es el siguiente: 
+
+**Quien_es_coronado_King_In_The_North_en_la_temporada_6_de_Games_Of_Thrones? A._Rob_Stark B._Rikon_Stark C._Jhon_Snow 1 C Tele** 
+
+El programa cambia los "_" por espacios y almacena en una estructura llamada "preguntas", la pregunta, sus opciones, categoria, número y respuesta correcta.
+
+Con la funcion rand se escoge una pregunta (seleccionando un numero de pregunta aleatorio del 1 al 4) correspondiente a la categoria de la casilla donde se encuentre el jugador en el tablero.   
+
+En esta imagen se muestra cómo se van mostrando las preguntas a responder por cada jugador. Si es correcta, se muestra un mensaje y se vuelve a repetir el turno de dicho jugador, si no, pasa el turno al siguiente jugador.  
 
 ![]( https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/Ronda_Preguntas.png )
 
