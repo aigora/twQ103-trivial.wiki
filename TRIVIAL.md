@@ -36,19 +36,20 @@ La siguiente imagen se corresponde con las reglas del juego disponibles para cad
 
 ![]( https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/Reglas_del_juego1.0.png) 
 
-_**3. Ejecución de la partida.**_
 
-A continuación se explica como el  programa ejecuta el juego y las acciones asociadas a dicha ejecución. 
+_**3. Configuración de partida.**_ 
 
-* Configuración de partida: 
-
-Esta imagen corresponde con la configuración de la partida, donde te pregunta cuántos jugadores serán, que nombres tienen la elección de ficha para el juego y quién empezará en primer lugar.
+Esta imagen corresponde con la configuración de la partida, donde te pregunta cuántos jugadores serán, que nombres tienen, la elección de ficha para el tablero y quién tendrá el primer turno en la partida.
 
 ![]( https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/Configuracion_del_juego.png )
 
+_**3. Ejecución de la partida.**_
+
+A continuación se explica cómo el  programa ejecuta el juego y las acciones asociadas a dicha ejecución. 
+
 * Tablero:
 
-Aquí se muestra el tablero del juego siendo cada casilla las 4 categorías del juego (C-Ciencia, T-Televisión y Cine, G-Geografía y D-Deportes, Q- Quesito, así como '-'-Pierde turno y '+'- Tirar de nuevo).
+Aquí se muestra el tablero del juego, cada casilla tiene asignada una función: generar una pregunta de la categoria correspondiente a su letra (C-Ciencia, T-Televisión y Cine, G-Geografía y D-Deportes), cuando es una "Q" da la oportunidad de ganar un quesito cuya categoría será eleccion del jugador , si contiene un '-' hace que el jugador pierda el turno y si es un '+' hace que el jugador tire de nuevo los dados.
 
 ![]( https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/Tablero.png )
 
@@ -65,5 +66,3 @@ Con la funcion rand se escoge una pregunta (seleccionando un numero de pregunta 
 En esta imagen se muestra cómo se van mostrando las preguntas a responder por cada jugador. Si es correcta, se muestra un mensaje y se vuelve a repetir el turno de dicho jugador, si no, pasa el turno al siguiente jugador.  
 
 ![]( https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/Ronda_Preguntas.png )
-
- 
