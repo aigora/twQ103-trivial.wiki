@@ -43,6 +43,11 @@ Esta imagen corresponde con la configuración de la partida, donde te pregunta c
 
 ![]( https://github.com/aigora/twQ103-trivial/blob/master/Imagenes/Configuracion_del_juego.png )
 
+*Asignación de turnos: 
+En primer luga el programa ejecuta la función "turno" para hacer que cada jugador tire el dado y selecciona cual es el jugador que ha tirado el dado de mayor puntuación. Luego, dentro del main hay un bucle for que reordena a los jugadores tomando como referencia el jugador con mayor puntuación en los dados, creando una nueva estructura llamada "jugadores_orden". La manera en que se ordenan los jugadores es señalada en el siguiente esquema:
+
+  ![](https://github.com/aigora/twQ103-trivial/blob/master/Asignacion_Turnos.png)
+
 _**3. Ejecución de la partida.**_
 
 A continuación se explica cómo el  programa ejecuta el juego y las acciones asociadas a dicha ejecución. 
